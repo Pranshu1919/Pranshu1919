@@ -1,7 +1,9 @@
 <div align="center">
 
 <!-- Animated 3D Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0e4a6d,100:00d4ff&height=210&section=header&text=Pranshu%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20WebRTC%20%26%20Socket.IO%20%7C%20300%2B%20DSA&descAlignY=62&descSize=17&animation=fadeIn" alt="Pranshu Kumar Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0e4a6d,100:00d4ff&height=210&section=header&text=Pranshu%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20WebRTC%20and%20Socket.IO%20%7C%20300%2B%20DSA&descAlignY=62&descSize=17&animation=fadeIn" alt="Pranshu Kumar Banner" />
+
+<br/>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/Pranshu1919">
