@@ -63,7 +63,7 @@
         Automated hourly pump & area-based tractor billing with farmer portal for dues and history.<br/><br/>
         <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind</code> <code>JWT</code><br/><br/>
         <a href="https://farm-billing.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="AgroLedger Live"/></a>
-        <a href="https://github.com/Pranshu1919/AgroLedger"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="AgroLedger Code"/></a>
+        <a href="https://github.com/Pranshu1919/FarmBilling"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="AgroLedger Code"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -73,7 +73,7 @@
         Manage tournaments, fixtures, teams, real-time live scores & points tables in one place.<br/><br/>
         <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Socket.IO</code><br/><br/>
         <a href="https://cric-local.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="CricLocal Live"/></a>
-        <a href="https://github.com/Pranshu1919/CriLocal"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="CricLocal Code"/></a>
+        <a href="https://github.com/Pranshu1919/CricLocal"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="CricLocal Code"/></a>
       </p>
     </td>
   </tr>
